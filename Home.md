@@ -18,3 +18,5 @@
 
 We are a group of five students from the Azrieli College of Engineering ,Jerusalem .
 Currently in our third year of our B.Sc in Software Engineering. 
+In our group we have three women and two men.
+We come from different religious believe and from different city's in Israel.
