@@ -1,5 +1,5 @@
 # Team Page
-
+----
 ## Team Members
 <a href="https://github.com/AvihaiV">
 <img src="https://avatars3.githubusercontent.com/u/26036841?v=3&u=90748fa405a59e92c605a00a169c608cb34f0462&s=400" alt="Avihai Vahab" width="100" height="100">
