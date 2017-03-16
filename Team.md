@@ -11,6 +11,7 @@
 <img src="https://avatars0.githubusercontent.com/u/26045104?v=3&s=460" alt="Hodaya Attia" width="100" height="100">
 <a href="https://github.com/karinbe">
 <img src="https://avatars3.githubusercontent.com/u/26060984?v=3&s=460" alt="Karin Benson" width="100" height="100">
+>
 
 ##Team Diversity
 
