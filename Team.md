@@ -1,4 +1,3 @@
-# Team Page
 
 ## Team Members
 
