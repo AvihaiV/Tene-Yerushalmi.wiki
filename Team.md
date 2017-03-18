@@ -14,14 +14,14 @@
 
 
 
-##Team Diversity
+## Team Diversity
 
 We are a group of five students from the Azrieli College of Engineering ,Jerusalem ,Israel.
 Currently in our third year of our B.Sc in Software Engineering. 
 In our group we have three women and two men.
 We come from different religious believe and from different city's in Israel.
 
-##Client
+## Client
 
 Tene Yerushalmi is a Pre Army Preparatory Program.
 
@@ -31,7 +31,7 @@ Preparatory encourages its members to military service and to meaningful and act
 
 Our focus in this project will be the Preparatory Alumni.
 
-##Team Values
+## Team Values
 
 - We put a lot of faith to one another, We will work in a very honesty environment.
 - We will communicate with one another, We will speak freely and openly.
@@ -40,7 +40,7 @@ Our focus in this project will be the Preparatory Alumni.
 - We will have meeting on a weekly basis and also we will talk on a daily basis with one another.
 - Every work session will start on a full belly and with a verity of good and healthy food.
 
-##Team Communication
+## Team Communication
 
 We will discuss every development step on our [Gitter Channel](https://gitter.im/Tene-Yerushalmi/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
