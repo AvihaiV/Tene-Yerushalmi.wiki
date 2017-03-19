@@ -1,4 +1,4 @@
 # SRS - Software Requirements Specification
 
 ## SRS External Document: 
-[link](./se-proj03-srs-template.docx)
+[SRS File](https://github.com/AvihaiV/Tene-Yerushalmi/blob/master/SRS-Tene-Yerushalmi.pdf)
