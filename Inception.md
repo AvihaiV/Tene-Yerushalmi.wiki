@@ -38,23 +38,23 @@ As we go along we will update the client on the process.
 
 
 
-##Development
+## Development
 
-###Tools
+### Tools
 
 We will use [Visual Studio Code](https://code.visualstudio.com/) to write the code and share it with each other.
 
 We will use the wide information from the internet, we will use current web pages that the client is using to get the information we need.
 
-###Deployment
+### Deployment
 
 We will use Googles [Firebase](https://firebase.google.com/) to upload our code and the make the website accessible.
 
-###Version Control  
+### Version Control  
 
 We will share our code with each other using Git/GitHub.
 
-###Initial Architecture
+### Initial Architecture
 
 To be upload in the near **Future**.
 
