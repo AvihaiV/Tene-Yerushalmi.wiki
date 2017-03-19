@@ -48,7 +48,7 @@ We will use the wide information from the internet, we will use current web page
 
 ### Deployment
 
-We will use Googles [Firebase](https://firebase.google.com/) to upload our code and the make the website accessible.
+We will use Googles [Firebase](https://firebase.google.com/) to upload our code and then make the website accessible.
 
 ### Version Control  
 
