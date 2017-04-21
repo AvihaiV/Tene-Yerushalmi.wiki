@@ -35,18 +35,17 @@ The user will go to the "Need Something" page and will create a new post and peo
 ![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
 
 ## 3. Persistence
-  All database is currently saved in Hahot-Hameshulash organization using a main Excel file that contains all of the information required about the youthful.
+  Currently the organization dose not have a Database, we will try and give them a free database option or we will use the current database they have for their other website. 
+  We will have a monthly update of PDF file that will have the newspaper information, we will also create web storage for the contact list and "Need Something" pages - using database.
 
 ## 4. Non-functional Requirements
 - The user interface will be simple and intuitive for use.
 
-- The user will not need to register to the system.
+- The upload time of the website will be less then 5 seconds.
 
-- The App will use an aranged excel file that will contain all data.
+- The app will have high security level.
 
 ## 5. Risk Management
-1- Low
-3- High
 
 |   | Risk | Severity | Probability | Response |Treatment Program |
 |---|------|----------|-------------|----------|------------------|
