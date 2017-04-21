@@ -26,7 +26,7 @@ Capability:
 
 ## 2. UML Modeling
 ### Class Diagrams
-![](http://i65.tinypic.com/2qvbdx0.png)
+![](http://i64.tinypic.com/2hs18x1.jpg)
 ### State-Chart Diagrams 
 ![ERD](http://i68.tinypic.com/14ngqrm.jpg)
 ### Sequence Diagrams
