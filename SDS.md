@@ -32,7 +32,7 @@ Capability:
 ### Sequence Diagrams
 The user will go to the "Need Something" page and will create a new post and people will be able to contact him or replay to the post
    
-![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
+![Sequence Diagram](http://i67.tinypic.com/im80pj.png)
 
 ## 3. Persistence
   Currently the organization dose not have a Database, we will try and give them a free database option or we will use the current database they have for their other website. 
