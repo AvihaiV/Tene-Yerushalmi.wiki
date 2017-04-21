@@ -4,32 +4,31 @@
 
 ### Introduction Document Goals
 - This document will assist in arraigning our project by implement UMLs and charts.   
-- Using UML charts we will be able to split our tasks between the team members.
-- Keeping our project medullary – open for extension but close for modifications by creating UML diagrams.
-- Priority arranging using risks and demands charts.
-- Keeping our project’s code simple and nun cumbersome.
+- Keeping our project medullary.
+- Risk table and demands chart prioritizing.
+- Keeping our project’s code simple and easy to track and use.
 
 Capability:
 
 |   | Ability | Risk | Description|
 |---|------|----------|----------|
-| 1 | Analyze the main database| High | Reading an Excel file that contains all database |
-| 2 | Creating Queries | High| Filter the data from the database according to demands |
-| 3 | Generate GUI forms| High| Creating GUI forms that will represent the queries from database |
-| 4 | Generate Reports| Medium | Creating a detailed report from the queries results |
+| 1 | Lack of database| High | Offering a free database or using an existing one |
+| 2 | Creating new contact| High| Making sure that the database is usable |
+| 3 | Generate GUI| High| Creating GUI that will be easy to use and clear to understand |
+| 4 | Generate Posts| Medium | Creating a forum that support posting |
 | 5 | App usage | Medium | Keeping user experience simple |
 
 ## Related Documentation
-- [Risk Management](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Inception)
-- [Team](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Team)
-- [SRS](https://github.com/orbardugo/Hahot-Hameshulash/wiki/srs)
+- [Risk Management](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/Inception)
+- [Team](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/Team)
+- [SRS](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/SRS)
 - [[SDS Review Summary]]
 
 ## 2. UML Modeling
 ### Class Diagrams
 ![](http://i65.tinypic.com/2qvbdx0.png)
-### ERD Diagrams
-![ERD](http://i64.tinypic.com/21mdy4o.jpg)
+### State-Chart Diagrams 
+![ERD](http://i68.tinypic.com/14ngqrm.jpg)
 ### Sequence Diagrams
 The user will insert in the form all the information necessary to create a report. once the form is full a query will be created and the main table will be sorted by this query.
    
