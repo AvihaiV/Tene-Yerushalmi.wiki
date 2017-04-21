@@ -36,6 +36,7 @@ The user will go to the "Need Something" page and will create a new post and peo
 
 ## 3. Persistence
   Currently the organization dose not have a Database, we will try and give them a free database option or we will use the current database they have for their other website. 
+
   We will have a monthly update of PDF file that will have the newspaper information, we will also create web storage for the contact list and "Need Something" pages - using database.
 
 ## 4. Non-functional Requirements
