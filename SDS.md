@@ -28,13 +28,11 @@ Capability:
 ### Class Diagrams
 ![](http://i64.tinypic.com/2hs18x1.jpg)
 ### State-Chart Diagrams 
-![ERD](http://i68.tinypic.com/14ngqrm.jpg)
+![](http://i68.tinypic.com/14ngqrm.jpg)
 ### Sequence Diagrams
-The user will insert in the form all the information necessary to create a report. once the form is full a query will be created and the main table will be sorted by this query.
+The user will go to the "Need Something" page and will create a new post and people will be able to contact him or replay to the post
    
 ![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
-
-### State Diagrams
 
 ## 3. Persistence
   All database is currently saved in Hahot-Hameshulash organization using a main Excel file that contains all of the information required about the youthful.
