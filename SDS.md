@@ -59,7 +59,7 @@ The user will go to the "Need Something" page and will create a new post and peo
 | 7 | The client have a lot requirements | 2| 2 |We will ask the client for a specific requirements |We will have a constant conversation with the client and we will keep them up to speed about the development of the app|
 
 ## 6. User manual
-- [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)
+- [User Manual](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/User-Manual)
 
 ## 7. Tests plan
 In order to make sure that our app is doing the right thing like posting a post and creating new contact, there is a need in tests that will verify this issue.</br>
