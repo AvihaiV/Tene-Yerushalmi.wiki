@@ -13,7 +13,7 @@ The app will have a Database that will store the contact information, the monthl
 
 **How to report on bug** : 
 
-1. For any issues with the website the user will be able to sent an email with the following information:
+1. For any issues with the website the user will be able to sent an email with the following information:<br>
 a. Detailed explanations of the issue.<br>
 b. how did it accrued.<br>
 c. workaround solution   <br>
