@@ -14,8 +14,8 @@
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
-- [Create ZFR Wiki page](https://github.com/orbardugo/Hahot-Hameshulash/issues/7)
-- [Create prototype](https://github.com/orbardugo/Hahot-Hameshulash/issues/6)
+- [Create ZFR Wiki page](https://github.com/AvihaiV/Tene-Yerushalmi/issues/7)
+- [Create Prototype](https://github.com/AvihaiV/Tene-Yerushalmi/issues/6)
 
 #### Total Estimation
 25/4/17
