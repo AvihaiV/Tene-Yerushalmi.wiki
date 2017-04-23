@@ -10,11 +10,11 @@ The 'Tene-Yerushalmi' project will be develop by few rounds. The ZFR (Zero Featu
 4. The first round will be designed in the Scrum method.
 
 ## Team Roles
-1. Scrum master - Dudi Hakakyan.
-2. Product owner - Ben Huri.
-ל 3. Dev. Stakeholder - Kfir Cohen.
-4. Architecture designer - Matan Ankona.
-4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
+1. Scrum master - Avihai Vahab.
+2. Product owner - Karin Benson.
+3. Dev. Stakeholder -  Sapir Eliyahu-Vahab & Avishai Attia. 
+4. Architecture designer - Hodaya Attia.
+5. Team members - Avihai Vahab, Sapir Eliyahu-Vahab, Karin Benson, Avishai Attia, Hodaya Attia.
 
 
 ## Task Management
