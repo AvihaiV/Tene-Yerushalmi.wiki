@@ -5,7 +5,8 @@ The app will have a Database that will store the contact information, the monthl
 **How to install** : <br>
 The user will receive a link to a website page and will enter the webpage using one of many browser app.<br>
 
-**How to use** : When the page was fully uploaded the user will choose one of four option:<br>
+**How to use** : <br>
+When the page was fully uploaded the user will choose one of four option:<br>
 1. Contact List.<br>
 2. Social Organization.<br>
 3. News Paper.<br>
