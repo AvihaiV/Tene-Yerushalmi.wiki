@@ -49,3 +49,7 @@ The user will go to the "Need Something" page and will create a new post and peo
 ![Sequence Diagram](http://i67.tinypic.com/im80pj.jpg)
 
 
+## Process, Methods & Tools
+- Visual Studio Code.
+- Firebase Database.
+- Create new forum.
