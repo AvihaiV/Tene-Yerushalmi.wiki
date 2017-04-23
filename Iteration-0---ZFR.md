@@ -1,43 +1,20 @@
-# Iteration 0 - Zero Feature Release
-
 ## Iteration Goals
-- [x] Version Control
-- [ ] Create prototype   
-- [x] [User Manual](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/User-Manual)
-- [x] [Readme - for new development](https://github.com/orbardugo/Hahot-Hameshulash/blob/master/README.md#development)
-- [x] [Create new labels](https://github.com/AvihaiV/Tene-Yerushalmi/labels)
-- [ ] Create schedule tasks - new project
-- [ ]  Next Iteration's planning
+The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Release), the first iteration, focuses on the administrative organization and infrastructure without product supply. The ZFR contains:
 
+1. List of User Stories that are sorted by the customer needs and divided by rounds.
+2. Exploring the necessary development tools: <br/> 
+   * Display Prototype.<br/> 
+   * Start using the version control system.<br/> 
+   * Preliminary.
+3. documentation.
+4. The first round will be designed in the Scrum method.
 
 ## Team Roles
+1. Scrum master - Dudi Hakakyan.
+2. Product owner - Ben Huri.
+ל 3. Dev. Stakeholder - Kfir Cohen.
+4. Architecture designer - Matan Ankona.
+4. Team members - Matan Ankona, Kfir Cohen, Dudi Hakakyan, Ben Huri.
+
 
 ## Task Management
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
-- [Create ZFR Wiki page](https://github.com/AvihaiV/Tene-Yerushalmi/issues/7)
-- [Create Prototype](https://github.com/AvihaiV/Tene-Yerushalmi/issues/6)
-
-#### Total Estimation
-25/4/17
-#### Screen shots
-
-## Documentation
-All Documentation are in .cs files in the project
-
-## Meeting Summaries
-Meeting schedule for 23/4 10:00 with Hadas
-
-## Retrospective
-### Class Diagrams
-![](http://i65.tinypic.com/2qvbdx0.png)
-### ERD Diagrams
-![ERD](http://i64.tinypic.com/21mdy4o.jpg)
-### Sequence Diagrams
-The user will insert in the form all the information necessary to create a report. once the form is full a query will be created and the main table will be sorted by this query.
-   
-![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
-
-### Process, Methods & Tools
- - Eclipse
- - XLSX file
-## Next [Iteration 1](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Iteration-1---MVP-Generate-Queries)
