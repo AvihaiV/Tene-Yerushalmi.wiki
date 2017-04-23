@@ -1,4 +1,3 @@
-# User Manual <br><br>
 **General Details** : Tene-Yerushalmi is a web page app that gives the alumni of the Yerushamli Preparatory the option to stay in touch with one another.
 The app will have a Database that will store the contact information, the monthly newspaper, social organization list and the "Need Something" forum based page, that people will be able to post new posts asking people for help or asking people to join then on a trip and etc.
 
