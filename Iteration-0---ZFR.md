@@ -38,7 +38,7 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 Meeting schedule for 23/4 10:20 with Hadas - We were talking on our current state on developing our website and we made a task list for the next time.
 
-##Retrospective
+## Retrospective
 
 ### Class Diagrams
 ![](http://i64.tinypic.com/2hs18x1.jpg)
@@ -46,5 +46,6 @@ Meeting schedule for 23/4 10:20 with Hadas - We were talking on our current stat
 ![](http://i68.tinypic.com/14ngqrm.jpg)
 ### Sequence Diagrams
 The user will go to the "Need Something" page and will create a new post and people will be able to contact him or replay to the post
-   
 ![Sequence Diagram](http://i67.tinypic.com/im80pj.jpg)
+
+
