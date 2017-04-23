@@ -20,9 +20,7 @@
 #### Total Estimation
 25/4/17
 #### Screen shots
-![](https://cdn.pbrd.co/images/6z588iLvk.png)
 
-![](https://cdn.pbrd.co/images/6zjRvLPOx.jpg)
 ## Documentation
 All Documentation are in .cs files in the project
 
