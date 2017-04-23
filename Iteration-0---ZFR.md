@@ -18,3 +18,5 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 
 
 ## Task Management
+
+#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
