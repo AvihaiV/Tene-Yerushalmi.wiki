@@ -31,3 +31,9 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ### Manuals:
 
 [User Manual](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/user-manual)
+[Developer Manual]()
+
+
+## Meeting Summaries:
+
+Meeting schedule for 23/4 10:20 with Hadas - We were talking on our current state on developing our website and we made a task list for the next time.
