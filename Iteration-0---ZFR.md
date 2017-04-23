@@ -20,3 +20,14 @@ The 'Mifalot' project will be develop by few rounds. The ZFR (Zero Feature Relea
 ## Task Management
 
 #### links to [issues](https://github.com/AvihaiV/Tene-Yerushalmi/milestone/1) and boards
+
+### Total Estimation
+
+### Screen shots
+
+
+## Documentation 
+
+### Manuals:
+
+[User Manual](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/user-manual)
