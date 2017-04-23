@@ -3,7 +3,7 @@
 ## Iteration Goals
 - [x] Version Control
 - [ ] Create prototype #6  
-- [x] [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/user-manual)
+- [x] [User Manual](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/User-Manual)
 - [x] [Readme - for new development](https://github.com/orbardugo/Hahot-Hameshulash/blob/master/README.md#development)
 - [x] [Create new labels](https://github.com/orbardugo/Hahot-Hameshulash/labels)
 - [x] Create schedule tasks - new project
