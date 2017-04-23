@@ -1,0 +1,5 @@
+#Under construction - The code is not finished yet.
+
+##Project's License
+###This is an open source, free BSD license under the copyrights of "Azrieli - Jerusalem Collage of Engineering".
+View the following license file before using the code.
