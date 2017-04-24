@@ -31,7 +31,7 @@ The 'Tene-Yerushalmi' project will be develop by few rounds. The ZFR (Zero Featu
 ### Manuals:
 
 [User Manual](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/user-manual) <br>
-[Developer Manual]()
+[Developer Manual](https://github.com/AvihaiV/Tene-Yerushalmi/wiki/Developer-Manual)
 
 
 ## Meeting Summaries:
