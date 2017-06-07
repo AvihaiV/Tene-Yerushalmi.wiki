@@ -43,7 +43,7 @@ We did not have any code created in Itr0.
 
 
 
-## Next Iter2
+## Next Iteration 2
 
 1. Designing the Home page CSS.
 2. Creating the "Contact List" page.
