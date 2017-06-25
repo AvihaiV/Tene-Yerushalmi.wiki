@@ -45,8 +45,7 @@ We successfully managed to connect to Firebase database.
    - Check the Contact List - adding, removing or editing.
    - Check the Organization List - adding, removing or editing by the administrator.
    - Check the Need Something - adding, removing or editing.
-   - Check the Newspaper - adding, removing or editing.
-   - Check the Newspaper - see if the Flipping book effect is working well.
+   - Check the Newspaper.
 * Meet with our client to show them the final product.
 
 
